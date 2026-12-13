@@ -1,0 +1,3 @@
+#!/bin/bash
+. $TreeFoamUserPath/app/bashrc-FOAM-v2306
+interFoam | tee solve.log
